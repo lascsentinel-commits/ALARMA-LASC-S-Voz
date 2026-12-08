@@ -1,0 +1,29 @@
+hola , puedes revisar y decirme por que  a veces no enciende solo   aun que tenga una alarma programada  pero solo sucede si pasaarto tiempor horas   5 por ejemplo y bueno   que sera  ya que si lo hago para  dentor de dos minutos si se prende  esta en la carpeta mira  :
+                                                                           
+┌──(whisper_env)─(dhamit㉿Serv-B-Kali)-[~/Documentos/MYCreIAtedAPPs/ALARMA_LASC-S]
+└─$ ls
+nstalar_voces_replc  SENTINEL_LASC.run
+                                                                           
+┌──(whisper_env)─(dhamit㉿Serv-B-Kali)-[~/Documentos/MYCreIAtedAPPs/ALARMA_LASC-S]
+└─$ nstalar_voces_replc 
+                                                                           
+┌──(whisper_env)─(dhamit㉿Serv-B-Kali)-[~/Documentos/MYCreIAtedAPPs/ALARMA_LASC-S/nstalar_voces_replc]
+└─$ ls
+'backup run o sh de alarma sentinel'   rutina_dhan.sh
+ backups                               sentinel_control
+ construir_sentinel_seguro.sh          SENTINEL_LASC.run
+ INSTALADOR_alarma.sh                  sentinel.log
+ INSTALADOR_UNIVERSAL_LASC.sh          sentinel_manager
+ instalar_piper_Finalv178.sh           sentinel_manager.build
+ INSTALAR_SENTINEL.sh                  sentinel_manager.py
+ payload.tar.gz                        sentinel_routine
+ __pycache__                           test_next.py
+ rutina_dhan.bak.old                   tmp_pos1
+ rutina_dhan.build                     tmp_pos2
+ rutina_dhan.dist                     'utimo chat'
+ rutina_dhan.onefile-build             venv_nuitka
+ rutina_dhan.py
+                                                                           
+┌──(whisper_env)─(dhamit㉿Serv-B-Kali)-[~/Documentos/MYCreIAtedAPPs/ALARMA_LASC-S/nstalar_voces_replc]
+└─$ 
+
