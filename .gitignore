@@ -55,3 +55,8 @@ uploads/
 audio_cache/
 data/
 logs/
+
+# Security hygiene (LASC Security Guardian)
+**/.backups/
+*.bak*
+*.sqlite*
